@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>primera app</title>
+</head>
+<body>
+    translator = Translator()
+
+print("Ejemplo de idiomas: 'es' = español, 'en' = inglés, 'po' = polaco, 'fr' = francés, 'de' = alemán")
+
+texto = input("Escribe el texto que quieres traducir: ")
+idioma_destino = input("¿A qué idioma quieres traducirlo? (ej. 'en' para inglés): ")
+
+traduccion = translator.translate(texto, dest=idioma_destino)
+
+print(f"\nTexto original: {texto}")
+print(f"Traducción ({idioma_destino}): {traduccion.text}")
+</body>
+</html>
